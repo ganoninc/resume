@@ -12,8 +12,8 @@ importers:
         specifier: ^1.93.2
         version: 1.100.0
       vite:
-        specifier: ^7.1.12
-        version: 7.3.7(@types/node@25.9.1)(sass@1.100.0)
+        specifier: ^7.3.8
+        version: 7.3.8(@types/node@25.9.1)(sass@1.100.0)
       vite-plugin-gh-pages:
         specifier: ^1.0.1
         version: 1.0.1
@@ -681,8 +681,8 @@ packages:
   vite-plugin-gh-pages@1.0.1:
     resolution: {integrity: sha512-BL83oPZINfCr/XcKXDAPtZR/zRKH4JyAdg5fHadOz2DxLnNYhHDKfWNdelHy+b4EYd/IGw7D85+p7lUuZJIVCg==}
 
-  vite@7.3.7:
-    resolution: {integrity: sha512-AHEzTORMbi7/7aXp7w7KZ5+DCUdSeLsJz0grY8xHpc9DHdYb0vQu6DqJfm2tOw3gDExNgPgnJTXxM6syYFHaCA==}
+  vite@7.3.8:
+    resolution: {integrity: sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1240,7 +1240,7 @@ snapshots:
     dependencies:
       gh-pages: 6.3.0
 
-  vite@7.3.7(@types/node@25.9.1)(sass@1.100.0):
+  vite@7.3.8(@types/node@25.9.1)(sass@1.100.0):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.4)
